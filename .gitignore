@@ -1,0 +1,20 @@
+# Deps
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Build
+dist/
+build/
+.vercel/
+.aws-sam/
+
+# Misc
+.DS_Store
+*.log
